@@ -1,0 +1,166 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Navbar */
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-link{
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffd43b !important;
+}
+
+/* Hero Section */
+.hero{
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("../images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:700;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.hero .btn{
+    padding:12px 35px;
+    border-radius:30px;
+}
+
+/* Cards */
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.card-body{
+    padding:30px;
+}
+
+.card h4{
+    color:#0d6efd;
+}
+
+/* Sections */
+section{
+    padding-top:60px;
+    padding-bottom:60px;
+}
+
+.bg-light{
+    background:#eef3ff !important;
+}
+
+/* Statistics */
+h2{
+    font-weight:700;
+}
+
+/* Buttons */
+.btn-primary{
+    border-radius:30px;
+}
+
+.btn-outline-primary{
+    border-radius:30px;
+}
+
+/* Footer */
+footer{
+    margin-top:50px;
+}
+
+footer p{
+    margin:0;
+}
+
+/* Smooth Scroll */
+html{
+    scroll-behavior:smooth;
+}
+
+/* Responsive */
+@media(max-width:992px){
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+    min-height:70vh;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.navbar-brand{
+    font-size:22px;
+}
+
+}
+
+@media(max-width:576px){
+
+.hero h1{
+    font-size:28px;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+.card{
+    margin-bottom:20px;
+}
+
+}
